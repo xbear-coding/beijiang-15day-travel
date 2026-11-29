@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T08:33:59+08:00",
- "generated_cn": "2026-11-29 08:33",
+ "generated": "2026-11-29T16:42:11+08:00",
+ "generated_cn": "2026-11-29 16:42",
  "source": "open-meteo",
  "source_url": "https://open-meteo.com/",
  "license": "CC-BY-4.0",
@@ -11,15 +11,15 @@
    "lon": 87.615,
    "date": "2026-11-29",
    "tmin": -1,
-   "tmax": 4,
-   "code": 45
+   "tmax": 3,
+   "code": 71
   },
   {
    "loc": "阿勒泰",
    "lat": 47.827,
    "lon": 88.133,
    "date": "2026-11-29",
-   "tmin": -14,
+   "tmin": -13,
    "tmax": -2,
    "code": 86
   },
@@ -28,7 +28,7 @@
    "lat": 48.578,
    "lon": 87.441,
    "date": "2026-11-29",
-   "tmin": -22,
+   "tmin": -21,
    "tmax": -2,
    "code": 85
   },
@@ -75,7 +75,7 @@
    "date": "2026-11-29",
    "tmin": 0,
    "tmax": 2,
-   "code": 51
+   "code": 71
   },
   {
    "loc": "赛里木湖",
@@ -83,7 +83,7 @@
    "lon": 81.119,
    "date": "2026-11-29",
    "tmin": -5,
-   "tmax": -4,
+   "tmax": -3,
    "code": 73
   },
   {
