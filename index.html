@@ -327,7 +327,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 .lodge-table td:nth-child(1)::before{content:none}
 .lodge-table--overview td:nth-child(2)::before{content:'地点'}
 .lodge-table--overview td:nth-child(3)::before{content:'酒店'}
-.lodge-table--overview td:nth-child(4)::before{content:'参考价'}
+.lodge-table--overview td:nth-child(4)::before{content:'本方案/晚'}
 .lodge-table--overview td:nth-child(5)::before{content:'档次'}
 .lodge-table--overview td:nth-child(6)::before{content:'为什么'}
 .lodge-table--plans td:nth-child(2)::before{content:'住法'}
@@ -343,7 +343,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 .lodge-table tfoot tr{border-color:var(--accent);background:var(--bg-secondary)!important}
 .lodge-table tfoot td{display:flex;justify-content:space-between}
 .lodge-table tfoot td:nth-child(1){font-weight:600;color:var(--accent)}
-.lodge-table tfoot td:nth-child(2)::before{content:'本方案/晚合计';color:var(--text-muted)}
+
 .lodge-table tfoot td:nth-child(3)::before{content:'备注';color:var(--text-muted)}
 
 
@@ -616,7 +616,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 .place-card__shot--none{display:flex;align-items:center;justify-content:center;cursor:default}
 .place-card__shot--none span{font-size:.78rem;letter-spacing:.06em;opacity:.55}
 .place-card__rooms{margin:.55rem 0 .15rem;padding:.5rem .65rem;background:var(--bg-secondary);border-left:2px solid var(--accent);border-radius:3px}
-.place-card__room{display:flex;gap:.55rem;font-size:.76rem;line-height:1.62;margin:.12rem 0}
+.place-card__room{display:flex;gap:.55rem;font-size:.76rem;line-height:1.62;margin:.12rem 0}.place-card__room-note{font-size:.72rem;color:var(--text-muted);margin-left:.2rem}
 .place-card__room-t{flex:0 0 auto;letter-spacing:.04em;opacity:.62}
 .place-card__room-t em{font-style:normal;margin-left:.3rem;padding:0 .3rem;border:1px solid currentColor;border-radius:2px;font-size:.68rem;opacity:.75}
 .place-card__room-v{flex:1 1 auto;opacity:.92}
@@ -724,7 +724,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
     <h3 class="page-title anchor-block" id="stayTop" style="font-size:1.3rem;margin-top:1.2rem">住宿总览</h3>
     <p class="page-desc">十四晚住哪儿，一张表看完。按"暖气足、位置方便、能拖行李箱"三条挑的首选。</p>
     <table class="lodge-table lodge-table--overview">
-      <thead><tr><th>晚</th><th>地点</th><th>酒店</th><th>参考价</th><th>档次</th><th>为何选它</th></tr></thead>
+      <thead><tr><th>晚</th><th>地点</th><th>酒店</th><th>本方案/晚</th><th>档次</th><th>为何选它</th></tr></thead>
       <tbody>
         <tr><td>D1</td><td>乌市机场</td><td>首选 温德姆花园(天山国际机场店)</td><td>本方案/晚 ¥695.41（实）　1间·套房三人同住</td><td class="lvl-a">A·首选</td><td>4.6分/828条 2025开业、免费班车接送机</td></tr>
         <tr><td>D2</td><td>阿勒泰</td><td>首选 金桥假日(将军山滑雪场店)</td><td>本方案/晚 ¥1,182（实）　3间·大床</td><td class="lvl-a">A·首选</td><td>4.6分/724条 暖气、2份早/间</td></tr>
@@ -746,13 +746,13 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
     <p class="page-desc" style="margin-top:1rem;border-left:3px solid #b4552d;padding-left:.9rem">冬季山里房源紧，禾木、喀纳斯、赛湖、温泉县提前 7–10 天订；按卡片上的店订就行，不用换方案。</p>
 
     <h3 class="page-title" style="font-size:1.3rem;margin-top:2rem">房型计价（14 晚 · 实价重算）</h3>
-    <p class="page-desc">下表「本方案/晚」是这几晚真正订下来的房费：D1 温德姆的套房、D6/D7 云蝶的两居室 LOFT 都是 1 间三人同住，其余各晚是 3 间大床。「房型备选」是该店其他房型的当晚起价（双床 / 大床 / 三人户型），只作想换房时的参考，不并进合计。实价来自 12 月已下的订单，估算为携程 11 月查询价，订房页实时价为准。</p>
+    <p class="page-desc">下表「本方案/晚」是这几晚真正订下来的房费：D1 温德姆的套房、D6/D7 云蝶的两居室 LOFT 都是 1 间三人同住，其余各晚是 3 间大床。「房型备选」是该店其他房型的当晚起价（双床 / 大床 / 三人户型），只作想换房时的参考，不并进合计；起价档常是特价/无窗/无早那一档，真要换房按卡片上的房型明细核对。实价来自 12 月已下的订单，估算为携程 11 月查询价，订房页实时价为准。</p>
     <table class="lodge-table lodge-table--plans">
       <thead><tr><th>方案</th><th>住法</th><th>14晚住宿</th><th>全程总价</th><th>人均</th></tr></thead>
       <tbody>
         <tr><td>三间大床</td><td>{{peopleCN}}人各住一间，逐晚实价×{{people}}</td><td>¥27,042.83</td><td>见算账页动态分摊</td><td id="planPerCap3">—</td></tr>
-        <tr><td>一间三床</td><td>本行程不采用：高星酒店基本无三床房，D 多晚按两间双床分睡也不经济</td><td>—</td><td>—</td><td>—</td></tr>
-        <tr><td>一间标间（2 人）</td><td>本行程为三人出行，不适用</td><td>—</td><td>—</td><td>—</td></tr>
+        <tr><td>一间三床</td><td>本行程不采用：高星酒店基本无三床房，多晚按两间双床分睡也不经济</td><td>不适用</td><td>不适用</td><td>不适用</td></tr>
+        <tr><td>一间标间（2 人）</td><td>本行程为三人出行，不适用</td><td>不适用</td><td>不适用</td><td>不适用</td></tr>
       </tbody>
     </table>
     <h4 style="margin:1.6rem 0 .6rem;font-size:1rem">逐晚住法（¥/晚 · 含税 · 12 月实际日期）</h4>
@@ -1497,7 +1497,12 @@ function cardTpl(p,kind){
     : `<div class="place-card__shot place-card__shot--none"><span>这处暂未配图</span></div>`;
   const more=imgs.length>1?`<span class="place-card__more">${imgs.length} 张</span>`:'';
   const src=p.imgSource?`<div class="place-card__src" title="图片来源：${p.imgSource}">图片来源：${p.imgSource}</div>`:'';
-  const rooms=(kind==='hotel'&&p.priceStd)?`<div class="place-card__rooms">
+  const roomFrom=(kind==='hotel'&&p.rooms&&(p.rooms.stdFrom||p.rooms.kingFrom||p.rooms.tripleFrom))
+  ?`<div class="place-card__room place-card__room--from"><span class="place-card__room-t">起价</span><span class="place-card__room-v">${[
+      p.rooms.stdFrom?'双 ¥'+p.rooms.stdFrom:'',
+      p.rooms.kingFrom?'大 ¥'+p.rooms.kingFrom:'',
+      p.rooms.tripleFrom?'三 ¥'+p.rooms.tripleFrom:''].filter(Boolean).join(' · ')}<span class="place-card__room-note">（最低档起价，多为特价/无窗/无早）</span></span></div>`:'';
+const rooms=(kind==='hotel'&&p.priceStd)?`<div class="place-card__rooms">${roomFrom}
       <div class="place-card__room"><span class="place-card__room-t">房型价位</span><span class="place-card__room-v">${p.priceStd}</span></div>
       <div class="place-card__room"><span class="place-card__room-t">三人同住${p.tripleHas&&TRI_BADGE[p.tripleHas]?`<em>${TRI_BADGE[p.tripleHas]}</em>`:''}</span><span class="place-card__room-v">${p.priceTriple||'—'}</span></div>
     </div>`:'';
