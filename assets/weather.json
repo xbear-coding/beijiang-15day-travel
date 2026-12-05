@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T01:10:28+08:00",
- "generated_cn": "2026-12-06 01:10",
+ "generated": "2026-12-06T07:13:35+08:00",
+ "generated_cn": "2026-12-06 07:13",
  "source": "open-meteo",
  "source_url": "https://open-meteo.com/",
  "license": "CC-BY-4.0",
@@ -11,7 +11,7 @@
    "lon": 87.615,
    "date": "2026-12-06",
    "tmin": -12,
-   "tmax": -7,
+   "tmax": -8,
    "code": 45
   },
   {
@@ -19,7 +19,7 @@
    "lat": 47.827,
    "lon": 88.133,
    "date": "2026-12-06",
-   "tmin": -23,
+   "tmin": -24,
    "tmax": -15,
    "code": 1
   },
@@ -73,7 +73,7 @@
    "lat": 44.329,
    "lon": 84.887,
    "date": "2026-12-06",
-   "tmin": -11,
+   "tmin": -12,
    "tmax": -8,
    "code": 45
   },
