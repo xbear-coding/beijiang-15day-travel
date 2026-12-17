@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T02:54:43+08:00",
- "generated_cn": "2026-12-17 02:54",
+ "generated": "2026-12-17T08:55:07+08:00",
+ "generated_cn": "2026-12-17 08:55",
  "source": "open-meteo",
  "source_url": "https://open-meteo.com/",
  "license": "CC-BY-4.0",
@@ -21,7 +21,7 @@
    "date": "2026-12-17",
    "tmin": -23,
    "tmax": -20,
-   "code": 3
+   "code": 45
   },
   {
    "loc": "禾木",
@@ -57,7 +57,7 @@
    "date": "2026-12-17",
    "tmin": -22,
    "tmax": -16,
-   "code": 1
+   "code": 3
   },
   {
    "loc": "乌尔禾",
@@ -66,7 +66,7 @@
    "date": "2026-12-17",
    "tmin": -18,
    "tmax": -13,
-   "code": 71
+   "code": 51
   },
   {
    "loc": "独山子",
@@ -74,7 +74,7 @@
    "lon": 84.887,
    "date": "2026-12-17",
    "tmin": -18,
-   "tmax": -14,
+   "tmax": -13,
    "code": 45
   },
   {
