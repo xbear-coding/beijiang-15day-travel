@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T01:41:07+08:00",
- "generated_cn": "2026-12-19 01:41",
+ "generated": "2026-12-19T05:55:22+08:00",
+ "generated_cn": "2026-12-19 05:55",
  "source": "open-meteo",
  "source_url": "https://open-meteo.com/",
  "license": "CC-BY-4.0",
@@ -10,7 +10,7 @@
    "lat": 43.876,
    "lon": 87.615,
    "date": "2026-12-19",
-   "tmin": -27,
+   "tmin": -28,
    "tmax": -18,
    "code": 45
   },
@@ -74,7 +74,7 @@
    "lon": 84.887,
    "date": "2026-12-19",
    "tmin": -21,
-   "tmax": -14,
+   "tmax": -15,
    "code": 2
   },
   {
@@ -84,7 +84,7 @@
    "date": "2026-12-19",
    "tmin": -13,
    "tmax": -6,
-   "code": 3
+   "code": 45
   },
   {
    "loc": "温泉县",
